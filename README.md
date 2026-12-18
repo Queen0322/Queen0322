@@ -1,22 +1,32 @@
-# 你好，我是 Queen0322 👋
+<h1 align="center">你好，我是 Queen0322 👋</h1>
 
-**产品经理 · 人力资源数字化与 AI 应用**  
-**Product Manager · HR Digital Transformation & AI Applications**
+<p align="center"><strong>产品经理 · Product Manager</strong></p>
+<p align="center">人力资源数字化 &nbsp; × &nbsp; AI 应用<br><sub>HR DIGITAL TRANSFORMATION &nbsp; × &nbsp; AI APPLICATIONS</sub></p>
 
-我关注员工和 HR 每天都会遇到的具体问题。比如，员工提交申请前，怎样才能知道还缺什么材料？当 AI 给出建议时，HR 又该如何核实依据？
+<br>
 
-I focus on everyday questions that employees and HR teams face. How can employees spot missing documents before submitting a request? How can HR teams verify the reasoning behind an AI recommendation?
+> 我设计 HR 产品，关注两个问题：员工能否轻松办完一件事，HR 能否看懂并核实 AI 的建议。
+>
+> I design HR products around two questions. Can employees get things done easily? Can HR teams understand and verify AI recommendations?
 
-## 我关注的产品问题 · Product questions I explore
+### 工作方法 &nbsp; / &nbsp; How I work
 
-| 方向 · Focus | 关键问题 · Key question |
-| --- | --- |
-| 员工体验 · Employee experience | 怎样让员工看懂流程、进度和下一步？<br>How can employees see where a request stands and what to do next? |
-| 流程设计 · Workflow design | 遇到例外情况时，谁来处理，需要哪些信息？<br>Who handles exceptions, and what context do they need? |
-| AI 辅助决策 · AI assistance | 当信息不足时，AI 怎样说明不确定性并交给人复核？<br>When evidence is incomplete, how should AI flag uncertainty and hand the case to a reviewer? |
+**01 &nbsp; 定义产品问题 · Product discovery**
 
-## 如何衡量效果 · Measuring impact
+从一次反复提交的申请开始，找出员工在哪一步遇到了困难。  
+I trace repeated submissions back to the step where employees get stuck.
 
-我关心三个信号：员工是否减少了重复提交，HR 是否缩短了处理时间，以及 AI 的错误建议能否被及时发现。
+**02 &nbsp; 设计人事流程 · HR digital transformation**
 
-I look for fewer resubmissions, shorter processing times, and early detection of incorrect AI recommendations.
+把材料要求放在提交前，让员工随时看得到进度、负责人和下一步。  
+I show requirements upfront and make status, ownership, and next steps visible throughout the process.
+
+**03 &nbsp; 让 AI 建议可核查 · AI applications**
+
+让 AI 标出缺失材料、列出判断依据，遇到不确定的情况交给 HR 复核。  
+I design AI tools to flag missing documents, cite evidence, and route uncertain cases to HR for review.
+
+---
+
+<p align="center"><strong>我关注的指标 · What I measure</strong></p>
+<p align="center">重复提交率 &nbsp; · &nbsp; 处理时长 &nbsp; · &nbsp; AI 错误检出率<br><sub>Resubmission rate &nbsp; · &nbsp; Processing time &nbsp; · &nbsp; AI error detection rate</sub></p>
